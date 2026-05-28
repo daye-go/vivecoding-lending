@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AI로 내 아이디어를 제품으로 만들고, 포트폴리오가 되는 MVP까지 완성한다. 토스·카카오 출신 프로덕트 디자이너와 뉴욕 테크 스타트업 테크리드 출신 엔지니어의 90분 프리오픈 웨비나." />
+  <meta property="og:title" content="Vibe Coding Product Builder · Pre-Open Webinar" />
+  <meta property="og:description" content="AI로 내 아이디어를 제품으로 만들고, 포트폴리오가 되는 MVP까지 완성한다." />
+  <title>Vibe Coding Product Builder · Pre-Open</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            accent: '#D7FF3A',
+            ink: '#0A0A0A',
+            paper: '#FAFAF7',
+          },
+          fontFamily: {
+            sans: ['Pretendard', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Pretendard', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+    .accent-underline { background-image: linear-gradient(transparent 60%, #D7FF3A 60%); background-repeat: no-repeat; }
+    .grid-lines { background-image: linear-gradient(to right, rgba(255,255,255,0.06) 1px, transparent 1px); background-size: 80px 100%; }
+    .tabular { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="bg-paper text-ink">
+
+  <!-- 1. Top recruitment banner -->
+  <div class="bg-ink text-white text-center text-xs sm:text-sm py-2.5 px-4 sticky top-0 z-50">
+    <span class="font-mono text-accent mr-2">[ PRE-OPEN ]</span>
+    <span>프리오픈 1기 한정 · 06.08 웨비나 신청 마감</span>
+    <span class="font-mono text-accent ml-2 tabular" id="dday">D-11</span>
+  </div>
+
+  <!-- 2. Hero Section -->
+  <header class="relative bg-ink text-white overflow-hidden">
+    <div class="absolute inset-0 grid-lines opacity-50 pointer-events-none"></div>
+    <div class="relative max-w-6xl mx-auto px-5 sm:px-8 pt-16 sm:pt-24 pb-20 sm:pb-28">
+      <div class="inline-flex items-center gap-2 border border-white/20 rounded-full px-3 py-1 text-xs font-mono tracking-wider">
+        <span class="w-1.5 h-1.5 rounded-full bg-accent animate-pulse"></span>
+        VIBE CODING PRODUCT BUILDER · PRE-OPEN
+      </div>
+
+      <h1 class="mt-8 text-[2.25rem] leading-[1.15] sm:text-6xl sm:leading-[1.1] font-black tracking-tight">
+        AI로 내 아이디어를 <br class="hidden sm:block" />
+        제품으로 만들고,<br />
+        <span class="accent-underline text-white">포트폴리오가 되는 MVP</span>까지<br class="hidden sm:block" />
+        완성한다.
+      </h1>
+
+      <p class="mt-8 max-w-2xl text-base sm:text-lg text-white/70 leading-relaxed">
+        토스·카카오 출신 프로덕트 디자이너와 뉴욕 테크 스타트업 테크리드 출신 엔지니어가 함께하는 90분 프리오픈 웨비나.
+        문제 정의 → MVP 설계 → Claude Code 활용 → 실제 서비스 런칭까지,
+        단순 토이프로젝트가 아닌 <span class="text-white font-semibold">커리어에 남는 결과물</span>을 만드는 방법을 배웁니다.
+      </p>
+
+      <div class="mt-10 flex flex-col sm:flex-row gap-3 sm:gap-4">
+        <a href="#cta" class="group inline-flex items-center justify-center bg-accent text-ink font-bold px-6 py-4 rounded-md hover:bg-white transition-colors">
+          06.08 웨비나 신청하기
+          <span class="ml-2 transition-transform group-hover:translate-x-1">→</span>
+        </a>
+        <a href="#program" class="inline-flex items-center justify-center border border-white/30 text-white font-medium px-6 py-4 rounded-md hover:bg-white/5 transition-colors">
+          프로그램 보기
+        </a>
+      </div>
+
+      <div class="mt-14 sm:mt-20 grid grid-cols-2 sm:grid-cols-4 gap-px bg-white/10 border border-white/10">
+        <div class="bg-ink p-5 sm:p-7">
+          <div class="text-4xl sm:text-5xl font-black tabular">90<span class="text-xl sm:text-2xl text-white/60 ml-0.5">분</span></div>
+          <div class="mt-2 text-xs sm:text-sm text-white/60">프리오픈 웨비나</div>
+        </div>
+        <div class="bg-ink p-5 sm:p-7">
+          <div class="text-4xl sm:text-5xl font-black tabular">2<span class="text-xl sm:text-2xl text-white/60 ml-0.5">명</span></div>
+          <div class="mt-2 text-xs sm:text-sm text-white/60">실무자 강사진</div>
+        </div>
+        <div class="bg-ink p-5 sm:p-7">
+          <div class="text-4xl sm:text-5xl font-black tabular text-accent">1<span class="text-xl sm:text-2xl text-white/60 ml-0.5">기</span></div>
+          <div class="mt-2 text-xs sm:text-sm text-white/60">한정 모집</div>
+        </div>
+        <div class="bg-ink p-5 sm:p-7">
+          <div class="text-3xl sm:text-5xl font-black">MVP</div>
+          <div class="mt-2 text-xs sm:text-sm text-white/60">최종 목표</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 4. WHY Section -->
+  <section class="bg-paper py-20 sm:py-28">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="max-w-3xl">
+        <div class="font-mono text-xs tracking-widest text-ink/50">— WHY US</div>
+        <h2 class="mt-4 text-3xl sm:text-5xl font-black tracking-tight leading-tight">
+          AI 바이브코딩 강의는 많습니다.<br />
+          우리는 <span class="accent-underline">이렇게 다릅니다.</span>
+        </h2>
+        <p class="mt-6 text-base sm:text-lg text-ink/70 leading-relaxed">
+          단순히 AI에게 코드를 시키는 법이 아니라, 실무자가 문제를 정의하고 제품을 출시하는 방식을 배웁니다.
+        </p>
+      </div>
+
+      <div class="mt-14 grid sm:grid-cols-2 gap-px bg-ink/10 border border-ink/10">
+        <div class="bg-paper p-7 sm:p-9">
+          <div class="font-mono text-xs text-ink/40">WHY 01</div>
+          <h3 class="mt-2 text-xl sm:text-2xl font-bold">결과물 Commit</h3>
+          <p class="mt-4 text-ink/70 leading-relaxed">
+            강의를 듣고 끝나지 않습니다. 문제 정의서, MVP 기획, 랜딩페이지 또는 웹서비스, 포트폴리오 정리까지 눈에 보이는 결과물을 기준으로 진행합니다.
+          </p>
+        </div>
+        <div class="bg-paper p-7 sm:p-9">
+          <div class="font-mono text-xs text-ink/40">WHY 02</div>
+          <h3 class="mt-2 text-xl sm:text-2xl font-bold">Product Thinking + Vibe Coding</h3>
+          <p class="mt-4 text-ink/70 leading-relaxed">
+            Claude Code 사용법만 배우면 결과물은 토이프로젝트에 머뭅니다. 어떤 문제를 풀지, 어떤 고객을 위한 제품인지, 어디까지 MVP로 만들지를 먼저 정리한 뒤 바이브코딩으로 구현합니다.
+          </p>
+        </div>
+        <div class="bg-paper p-7 sm:p-9">
+          <div class="font-mono text-xs text-ink/40">WHY 03</div>
+          <h3 class="mt-2 text-xl sm:text-2xl font-bold">토스·카카오식 실무 피드백</h3>
+          <p class="mt-4 text-ink/70 leading-relaxed">
+            포트폴리오가 되는 프로젝트는 화면이 예쁜 프로젝트가 아닙니다. 문제 정의, 의사결정 근거, 유저 관점, 비즈니스 임팩트가 보여야 합니다. 토스·카카오 출신 디자이너의 관점으로 결과물을 함께 다듬습니다.
+          </p>
+        </div>
+        <div class="bg-paper p-7 sm:p-9">
+          <div class="font-mono text-xs text-ink/40">WHY 04</div>
+          <h3 class="mt-2 text-xl sm:text-2xl font-bold">운영 가능한 서비스 구조</h3>
+          <p class="mt-4 text-ink/70 leading-relaxed">
+            만드는 것에서 끝나지 않고, 신청 폼, 데이터 저장, 관리자 화면, 배포처럼 실제 서비스 운영에 필요한 기본 구조까지 이해합니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Program Overview -->
+  <section id="program" class="bg-ink text-white py-20 sm:py-28">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="font-mono text-xs tracking-widest text-white/50">— PROGRAM</div>
+      <h2 class="mt-4 text-3xl sm:text-5xl font-black tracking-tight leading-tight">
+        Vibe Coding Product Builder<br />
+        <span class="text-accent">Pre-Open</span>
+      </h2>
+      <p class="mt-6 max-w-2xl text-white/70 leading-relaxed">
+        06.08 프리오픈 웨비나를 시작으로, 문제 정의 → MVP 설계 → Claude Code 구현 → 배포 → 포트폴리오화까지 이어지는 실전형 바이브코딩 부트캠프를 준비하고 있습니다.
+      </p>
+
+      <div class="mt-12 grid sm:grid-cols-2 gap-px bg-white/10 border border-white/10">
+        <div class="bg-ink p-5 sm:p-6 flex justify-between"><span class="text-white/50 text-sm">가제</span><span class="font-semibold text-right">시장에 먹히는 프로덕트를 만들기 위한 바이브코딩</span></div>
+        <div class="bg-ink p-5 sm:p-6 flex justify-between"><span class="text-white/50 text-sm">일정</span><span class="font-semibold font-mono tabular">2026.06.08</span></div>
+        <div class="bg-ink p-5 sm:p-6 flex justify-between"><span class="text-white/50 text-sm">시간</span><span class="font-semibold">1시간 30분</span></div>
+        <div class="bg-ink p-5 sm:p-6 flex justify-between"><span class="text-white/50 text-sm">방식</span><span class="font-semibold">온라인 웨비나</span></div>
+        <div class="bg-ink p-5 sm:p-6 flex justify-between"><span class="text-white/50 text-sm">대상</span><span class="font-semibold text-right">취준생·주니어·디자이너·PM/기획자·비개발자</span></div>
+        <div class="bg-ink p-5 sm:p-6 flex justify-between"><span class="text-white/50 text-sm">핵심 도구</span><span class="font-semibold">Claude Code</span></div>
+        <div class="sm:col-span-2 bg-ink p-5 sm:p-6 flex justify-between"><span class="text-white/50 text-sm">목표</span><span class="font-semibold text-right">커리어에 쓸 수 있는 MVP 제작 방향 이해</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Webinar Composition -->
+  <section class="bg-paper py-20 sm:py-28">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="font-mono text-xs tracking-widest text-ink/50">— SESSIONS</div>
+      <h2 class="mt-4 text-3xl sm:text-5xl font-black tracking-tight leading-tight">
+        90분 안에 바이브코딩의<br />
+        <span class="accent-underline">기준을 다시 잡습니다.</span>
+      </h2>
+
+      <div class="mt-14 space-y-6 sm:space-y-8">
+        <!-- Session 01 -->
+        <div class="border border-ink/10 bg-white">
+          <div class="grid sm:grid-cols-[200px_1fr]">
+            <div class="p-6 sm:p-8 bg-ink text-white">
+              <div class="font-mono text-xs text-accent">SESSION 01</div>
+              <div class="mt-3 font-mono text-2xl font-bold tabular">30<span class="text-sm text-white/60">분</span></div>
+              <div class="mt-6 text-sm text-white/60">고다예</div>
+            </div>
+            <div class="p-6 sm:p-8">
+              <h3 class="text-xl sm:text-2xl font-bold">시장에 먹히는 프로덕트의 본질</h3>
+              <ul class="mt-5 space-y-2 text-ink/75">
+                <li class="flex gap-3"><span class="text-accent font-bold">/</span>왜 대부분의 토이프로젝트는 포트폴리오가 되지 못하는가</li>
+                <li class="flex gap-3"><span class="text-accent font-bold">/</span>시장에서 먹히는 문제와 단순 아이디어의 차이</li>
+                <li class="flex gap-3"><span class="text-accent font-bold">/</span>취준생·주니어가 만들면 좋은 MVP 유형</li>
+                <li class="flex gap-3"><span class="text-accent font-bold">/</span>토스/카카오식 문제 정의 방식</li>
+                <li class="flex gap-3"><span class="text-accent font-bold">/</span>바이브코딩 전에 반드시 정리해야 하는 것</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Session 02 -->
+        <div class="border border-ink/10 bg-white">
+          <div class="grid sm:grid-cols-[200px_1fr]">
+            <div class="p-6 sm:p-8 bg-ink text-white">
+              <div class="font-mono text-xs text-accent">SESSION 02</div>
+              <div class="mt-3 font-mono text-2xl font-bold tabular">30<span class="text-sm text-white/60">분</span></div>
+              <div class="mt-6 text-sm text-white/60">이호연</div>
+            </div>
+            <div class="p-6 sm:p-8">
+              <h3 class="text-xl sm:text-2xl font-bold">바이브코딩 누구보다 잘 하는 법</h3>
+              <ul class="mt-5 space-y-2 text-ink/75">
+                <li class="flex gap-3"><span class="text-accent font-bold">/</span>Claude Code 기본 사용 흐름</li>
+                <li class="flex gap-3"><span class="text-accent font-bold">/</span>AI에게 요구사항을 전달하는 법</li>
+                <li class="flex gap-3"><span class="text-accent font-bold">/</span>바이브코딩 꿀팁</li>
+                <li class="flex gap-3"><span class="text-accent font-bold">/</span>운영 가능한 서비스로 만들기 위한 기본 개념</li>
+                <li class="flex gap-3"><span class="text-accent font-bold">/</span>데이터 저장, 관리자 화면, 배포, 오류 수정의 큰 흐름</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Session 03 -->
+        <div class="border border-ink/10 bg-white">
+          <div class="grid sm:grid-cols-[200px_1fr]">
+            <div class="p-6 sm:p-8 bg-ink text-white">
+              <div class="font-mono text-xs text-accent">SESSION 03</div>
+              <div class="mt-3 font-mono text-2xl font-bold tabular">30<span class="text-sm text-white/60">분</span></div>
+              <div class="mt-6 text-sm text-white/60">공동 Q&amp;A</div>
+            </div>
+            <div class="p-6 sm:p-8">
+              <h3 class="text-xl sm:text-2xl font-bold">실시간 Q&amp;A</h3>
+              <ul class="mt-5 space-y-2 text-ink/75">
+                <li class="flex gap-3"><span class="text-accent font-bold">/</span>내 아이디어로 참여 가능한지</li>
+                <li class="flex gap-3"><span class="text-accent font-bold">/</span>코딩을 몰라도 가능한지</li>
+                <li class="flex gap-3"><span class="text-accent font-bold">/</span>포트폴리오용으로 어떤 서비스를 만들면 좋은지</li>
+                <li class="flex gap-3"><span class="text-accent font-bold">/</span>실제 배포까지 하려면 무엇이 필요한지</li>
+                <li class="flex gap-3"><span class="text-accent font-bold">/</span>후속 부트캠프는 어떻게 진행되는지</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Looking For -->
+  <section class="bg-paper py-20 sm:py-28 border-t border-ink/10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="font-mono text-xs tracking-widest text-ink/50">— WHO</div>
+      <h2 class="mt-4 text-3xl sm:text-5xl font-black tracking-tight leading-tight">
+        이런 분을 <span class="accent-underline">찾습니다.</span>
+      </h2>
+
+      <div class="mt-14 grid sm:grid-cols-2 gap-6">
+        <div class="p-7 sm:p-8 bg-white border border-ink/10">
+          <div class="font-mono text-sm text-ink/40">01</div>
+          <h3 class="mt-2 text-lg sm:text-xl font-bold">포트폴리오에 넣을 실전 프로젝트가 필요한 분</h3>
+          <p class="mt-3 text-ink/70 leading-relaxed">클론코딩이나 UI 과제가 아니라, 내 문제 정의와 의사결정이 보이는 프로젝트를 만들고 싶은 분.</p>
+        </div>
+        <div class="p-7 sm:p-8 bg-white border border-ink/10">
+          <div class="font-mono text-sm text-ink/40">02</div>
+          <h3 class="mt-2 text-lg sm:text-xl font-bold">AI를 공부가 아니라 결과물 제작에 쓰고 싶은 분</h3>
+          <p class="mt-3 text-ink/70 leading-relaxed">ChatGPT, Claude, Claude Code를 단순 체험이 아니라 실제 서비스 제작의 지렛대로 쓰고 싶은 분.</p>
+        </div>
+        <div class="p-7 sm:p-8 bg-white border border-ink/10">
+          <div class="font-mono text-sm text-ink/40">03</div>
+          <h3 class="mt-2 text-lg sm:text-xl font-bold">기획/디자인은 할 수 있지만 구현이 막막한 분</h3>
+          <p class="mt-3 text-ink/70 leading-relaxed">아이디어와 화면은 있는데 개발 단계에서 막혀 항상 프로젝트가 멈췄던 분.</p>
+        </div>
+        <div class="p-7 sm:p-8 bg-white border border-ink/10">
+          <div class="font-mono text-sm text-ink/40">04</div>
+          <h3 class="mt-2 text-lg sm:text-xl font-bold">취업과 커리어 전환을 준비하는 주니어</h3>
+          <p class="mt-3 text-ink/70 leading-relaxed">네카라쿠배, 토스, 카카오 같은 프로덕트 조직이 보는 방식으로 내 프로젝트를 설명하고 싶은 분.</p>
+        </div>
+      </div>
+
+      <div class="mt-12 p-6 sm:p-8 border border-dashed border-ink/30 bg-paper">
+        <div class="font-mono text-xs text-ink/50">— NOT FOR</div>
+        <h3 class="mt-2 text-lg sm:text-xl font-bold">이런 분께는 맞지 않습니다</h3>
+        <ul class="mt-4 grid sm:grid-cols-2 gap-x-6 gap-y-2 text-ink/70 text-sm sm:text-base">
+          <li>· 코딩 문법만 깊게 배우고 싶은 분</li>
+          <li>· 강의를 듣기만 하고 직접 만들 생각이 없는 분</li>
+          <li>· 이미 Claude Code로 서비스를 여러 개 배포해본 분</li>
+          <li>· 단기간에 무조건 수익을 보장받고 싶은 분</li>
+          <li class="sm:col-span-2">· 아이디어 검증이나 피드백 없이 그냥 원하는 기능만 만들고 싶은 분</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Instructors -->
+  <section class="bg-ink text-white py-20 sm:py-28">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="font-mono text-xs tracking-widest text-white/50">— INSTRUCTORS</div>
+      <h2 class="mt-4 text-3xl sm:text-5xl font-black tracking-tight leading-tight">
+        실무자가 직접<br />
+        <span class="text-accent">가르칩니다.</span>
+      </h2>
+
+      <div class="mt-14 grid lg:grid-cols-2 gap-px bg-white/10 border border-white/10">
+        <!-- 고다예 -->
+        <div class="bg-ink p-7 sm:p-10">
+          <div class="flex items-start gap-5">
+            <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-accent text-ink flex items-center justify-center text-2xl sm:text-3xl font-black flex-shrink-0">고</div>
+            <div>
+              <h3 class="text-2xl font-bold">고다예</h3>
+              <p class="mt-1 text-white/60 text-sm">Product Designer · Toss · Kakao 출신</p>
+            </div>
+          </div>
+          <p class="mt-6 text-white/75 leading-relaxed">
+            핀테크, B2B SaaS, AI/LLM 제품을 경험한 프로덕트 디자이너. 토스와 카카오에서의 실무 경험을 바탕으로 문제 정의, UX 설계, 데이터 기반 의사결정, 포트폴리오가 되는 제품 사고를 전달합니다.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="text-xs font-mono border border-white/20 text-white/80 px-2.5 py-1 rounded-full">프로덕트 문제 정의</span>
+            <span class="text-xs font-mono border border-white/20 text-white/80 px-2.5 py-1 rounded-full">UX/UI 설계</span>
+            <span class="text-xs font-mono border border-white/20 text-white/80 px-2.5 py-1 rounded-full">포트폴리오 피드백</span>
+            <span class="text-xs font-mono border border-white/20 text-white/80 px-2.5 py-1 rounded-full">데이터 기반 개선</span>
+            <span class="text-xs font-mono border border-white/20 text-white/80 px-2.5 py-1 rounded-full">주니어 교육</span>
+          </div>
+        </div>
+
+        <!-- 이호연 -->
+        <div class="bg-ink p-7 sm:p-10">
+          <div class="flex items-start gap-5">
+            <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-accent text-ink flex items-center justify-center text-2xl sm:text-3xl font-black flex-shrink-0">이</div>
+            <div>
+              <h3 class="text-2xl font-bold">이호연</h3>
+              <p class="mt-1 text-white/60 text-sm">Tech Lead · NY Tech Startup 출신</p>
+            </div>
+          </div>
+          <p class="mt-6 text-white/75 leading-relaxed">
+            뉴욕 테크 스타트업 테크리드 출신으로, Claude Code와 AI 개발 도구를 활용한 서비스 구현과 운영 흐름을 전달합니다. 단순 코드 작성이 아니라 AI가 일할 수 있는 환경과 요구사항을 설계하는 법을 알려줍니다.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="text-xs font-mono border border-white/20 text-white/80 px-2.5 py-1 rounded-full">Claude Code</span>
+            <span class="text-xs font-mono border border-white/20 text-white/80 px-2.5 py-1 rounded-full">AI 개발 워크플로우</span>
+            <span class="text-xs font-mono border border-white/20 text-white/80 px-2.5 py-1 rounded-full">서비스 운영 구조</span>
+            <span class="text-xs font-mono border border-white/20 text-white/80 px-2.5 py-1 rounded-full">배포·유지보수</span>
+            <span class="text-xs font-mono border border-white/20 text-white/80 px-2.5 py-1 rounded-full">어드민 시스템</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. FAQ -->
+  <section class="bg-paper py-20 sm:py-28">
+    <div class="max-w-3xl mx-auto px-5 sm:px-8">
+      <div class="font-mono text-xs tracking-widest text-ink/50">— FAQ</div>
+      <h2 class="mt-4 text-3xl sm:text-5xl font-black tracking-tight leading-tight">자주 묻는 질문</h2>
+
+      <div class="mt-12 divide-y divide-ink/10 border-y border-ink/10">
+        <details class="group py-5">
+          <summary class="flex justify-between items-start cursor-pointer list-none font-semibold text-base sm:text-lg">
+            <span>코딩을 몰라도 참여할 수 있나요?</span>
+            <span class="ml-4 text-ink/40 group-open:rotate-45 transition-transform text-2xl leading-none">+</span>
+          </summary>
+          <p class="mt-4 text-ink/70 leading-relaxed">네. 코딩 문법을 깊게 몰라도 참여할 수 있습니다. 다만 Claude Code를 사용해 실제 결과물을 만드는 흐름을 다루기 때문에 노트북 사용과 기본적인 웹서비스 구조에 대한 관심은 필요합니다.</p>
+        </details>
+        <details class="group py-5">
+          <summary class="flex justify-between items-start cursor-pointer list-none font-semibold text-base sm:text-lg">
+            <span>디자이너만 대상인가요?</span>
+            <span class="ml-4 text-ink/40 group-open:rotate-45 transition-transform text-2xl leading-none">+</span>
+          </summary>
+          <p class="mt-4 text-ink/70 leading-relaxed">아닙니다. 취준생, 주니어 디자이너, PM/PO 지망생, 기획자, 비개발자, 사이드프로젝트를 만들고 싶은 직장인 모두 참여할 수 있습니다.</p>
+        </details>
+        <details class="group py-5">
+          <summary class="flex justify-between items-start cursor-pointer list-none font-semibold text-base sm:text-lg">
+            <span>90분 안에 서비스를 완성하나요?</span>
+            <span class="ml-4 text-ink/40 group-open:rotate-45 transition-transform text-2xl leading-none">+</span>
+          </summary>
+          <p class="mt-4 text-ink/70 leading-relaxed">90분 웨비나에서는 전체 흐름과 핵심 기준을 이해하는 것이 목표입니다. 실제 제작은 후속 1일/2일/4주 부트캠프에서 진행할 수 있습니다.</p>
+        </details>
+        <details class="group py-5">
+          <summary class="flex justify-between items-start cursor-pointer list-none font-semibold text-base sm:text-lg">
+            <span>Claude Code를 미리 설치해야 하나요?</span>
+            <span class="ml-4 text-ink/40 group-open:rotate-45 transition-transform text-2xl leading-none">+</span>
+          </summary>
+          <p class="mt-4 text-ink/70 leading-relaxed">웨비나에서는 필수는 아닙니다. 다만 후속 실습형 부트캠프 참여를 원한다면 Claude Code 사용 환경이 필요할 수 있습니다.</p>
+        </details>
+        <details class="group py-5">
+          <summary class="flex justify-between items-start cursor-pointer list-none font-semibold text-base sm:text-lg">
+            <span>포트폴리오 피드백도 받을 수 있나요?</span>
+            <span class="ml-4 text-ink/40 group-open:rotate-45 transition-transform text-2xl leading-none">+</span>
+          </summary>
+          <p class="mt-4 text-ink/70 leading-relaxed">웨비나 Q&amp;A에서 일부 질문을 받을 예정이며, 후속 부트캠프에서는 결과물을 포트폴리오로 정리하는 과정까지 포함할 수 있습니다.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Final CTA -->
+  <section id="cta" class="bg-ink text-white py-24 sm:py-32 relative overflow-hidden">
+    <div class="absolute inset-0 grid-lines opacity-30"></div>
+    <div class="relative max-w-4xl mx-auto px-5 sm:px-8 text-center">
+      <div class="inline-flex items-center gap-2 border border-accent/40 bg-accent/5 rounded-full px-4 py-1.5 text-xs font-mono tracking-wider text-accent">
+        <span class="w-1.5 h-1.5 rounded-full bg-accent animate-pulse"></span>
+        모집 마감 <span id="dday2" class="tabular">D-11</span>
+      </div>
+
+      <h2 class="mt-8 text-3xl sm:text-5xl font-black tracking-tight leading-tight">
+        AI로 만든 결과물이<br />
+        진짜 <span class="accent-underline text-white">커리어 자산</span>이 되려면,<br />
+        코딩보다 먼저<br />
+        <span class="text-accent">제품을 보는 눈</span>이 필요합니다.
+      </h2>
+
+      <div class="mt-12">
+        <a href="https://tally.so/" target="_blank" rel="noopener" class="group inline-flex items-center justify-center bg-accent text-ink font-bold text-lg px-8 py-5 rounded-md hover:bg-white transition-colors">
+          06.08 웨비나 신청하기
+          <span class="ml-3 transition-transform group-hover:translate-x-1">→</span>
+        </a>
+        <p class="mt-5 text-sm text-white/50">프리오픈 1기 한정 모집 · 신청자에게 후속 부트캠프 우선 안내</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-ink text-white/40 border-t border-white/10 py-10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row justify-between gap-4 text-xs">
+      <div class="font-mono">VIBE CODING PRODUCT BUILDER · PRE-OPEN 2026</div>
+      <div>문의: designer.daye@gmail.com</div>
+    </div>
+  </footer>
+
+  <script>
+    // D-day 계산 (웨비나: 2026-06-08)
+    (function() {
+      const target = new Date('2026-06-08T00:00:00+09:00');
+      const now = new Date();
+      const diff = Math.max(0, Math.ceil((target - now) / (1000 * 60 * 60 * 24)));
+      const text = diff > 0 ? 'D-' + diff : 'D-DAY';
+      document.querySelectorAll('#dday, #dday2').forEach(el => el.textContent = text);
+    })();
+  </script>
+</body>
+</html>
